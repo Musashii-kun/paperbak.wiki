@@ -25,7 +25,7 @@ Overview page about Paperbak, what references it and sister-projects
 * 2009 Datamatrix dmtxread and dmtxwrite "I am looking for a tool that to export a GPG private key to a Data  
 > Matrix 2d barcode for long-term archival." TPK Archival https://www.mail-archive.com/gnupg-users@gnupg.org/msg10827.html David Shaw
 
-=== Bitcoin paperkey, paperbank ===
+=== Bitcoin paperwallet, paperkey, paperbank ===
 * Paperwallet https://en.bitcoin.it/wiki/Paper_wallet https://blockchain.info/wallet/paper-tutorial https://www.bitaddress.org
 * Bitcoin Paper Key - using a thermal USB printer and a basic linux box (like a Rrasp. PI) - Bitcoin Paper Wallet Generator https://github.com/makevoid/paperbank
 * http://cryptographi.com/pages/support
