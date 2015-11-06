@@ -27,5 +27,5 @@ Overview page about Paperbak, what references it and sister-projects
 
 === Bitcoin paperwallet, paperkey, paperbank ===
 * Paperwallet https://en.bitcoin.it/wiki/Paper_wallet https://blockchain.info/wallet/paper-tutorial https://www.bitaddress.org
-* Bitcoin Paper Key - using a thermal USB printer and a basic linux box (like a Rrasp. PI) - Bitcoin Paper Wallet Generator https://github.com/makevoid/paperbank
-* http://cryptographi.com/pages/support .
+* Bitcoin Paper Key - using a thermal USB printer and a basic linux box (like a Rrasp. PI) - Bitcoin Paper Wallet Generator https://github.com/makevoid/paperbank/
+* http://cryptographi.com/pages/support/
