@@ -12,6 +12,7 @@ Overview page about Paperbak, what references it and sister-projects
 * 1991 "Meine Geschichte über Rechenhilfsmittel" http://www.peterkernwein.de/Rechengeraete-Sammlung/paperdisk.htm
 * 2012 "PaperBack: Backing up on… paper?" http://www.itproportal.com/2012/08/15/paperback-backing-up-on-paper/
 * 2015 Simple Data Backup with Paper Based QR Codes http://www.grant-trebbin.com/2015/05/encode-and-decode-file-backed-up-as.html
+* https://en.wikipedia.org/wiki/List_of_Storage_hierarchy_media_with_costs
 
 === QR codes ===
 * 2012 QR codes for backup ? http://blog.liw.fi/posts/qr-backup/
