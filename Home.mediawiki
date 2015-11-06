@@ -21,8 +21,7 @@ Overview page about Paperbak, what references it and sister-projects
 
 * 2015 Paper SSH & GPG key backups (talking about Datamatrix and QR) https://www.piggott.me.uk/2015/05/20/paper-ssh-gpg-key-backups/
 * 2010 HOWTO Backup your GnuPG secret key on paper https://schnouki.net/posts/2010/03/22/howto-backup-your-gnupg-secret-key-on-paper/
-* 2009 Datamatrix dmtxread and dmtxwrite "I am looking for a tool that to export a GPG private key to a Data  
-> Matrix 2d barcode for long-term archival." TPK Archival https://www.mail-archive.com/gnupg-users@gnupg.org/msg10827.html David Shaw
+* 2009 Datamatrix dmtxread and dmtxwrite "I am looking for a tool that to export a GPG private key to a DataMatrix 2d barcode for long-term archival." TPK Archival https://www.mail-archive.com/gnupg-users@gnupg.org/msg10827.html David Shaw
 
 === Bitcoin paperwallet, paperkey, paperbank ===
 * Paperwallet https://en.bitcoin.it/wiki/Paper_wallet https://blockchain.info/wallet/paper-tutorial https://www.bitaddress.org
