@@ -7,6 +7,7 @@ Overview page about Paperbak, what references it and sister-projects
 === References and further resources ===
 
 * 2009 Making Computer Backups - On Paper?! (Youtube video demonstration of Paperbak) https://www.youtube.com/watch?v=Q6UctIrZuz4
+* 2010 Long-term archiving of digital data on microfilm http://publik.tuwien.ac.at/files/PubDat_191964.pdf
 * 2012 "Paperbak lets you back up your files onto paper…yes paper! [Freeware]" http://www.redferret.net/?p=33146
 * 2012 A paper-based backup solution (not as stupid as it sounds) http://www.extremetech.com/extreme/134427-a-paper-based-backup-solution-not-as-stupid-as-it-sounds#disqus_thread
 * 1991 "Meine Geschichte über Rechenhilfsmittel" http://www.peterkernwein.de/Rechengeraete-Sammlung/paperdisk.htm
